@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Star Natural Soap — Pure Herbal Skincare &amp; Handmade Soaps</title>
+  <meta name="description" content="Shop handcrafted Ayurvedic soaps, Herbal Hair Oil &amp; Sulfate-Free Herbal Shampoo from Star Natural Soap. Free delivery above ₹799. Code STAR69 for ₹69 off above ₹499." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%23133827'/><path d='M32 12l5.2 14.3L52 32l-14.8 5.7L32 52l-5.2-14.3L12 32l14.8-5.7z' fill='%23D4AF63'/></svg>" />
+</head>
+<body>
+
+  <!-- ======================= TOP ANNOUNCEMENT BAR ======================= -->
+  <div class="announcement-bar" role="region" aria-label="Offers and delivery">
+    <div class="announcement-inner">
+      <span>✨ Free Delivery on orders above <strong>₹799</strong></span>
+      <span class="sep">•</span>
+      <button class="announcement-code" type="button" data-copy-coupon="STAR69" title="Click to copy STAR69">
+        Use code <strong>STAR69</strong> for flat ₹69 off above ₹499
+      </button>
+      <span class="sep hide-sm">•</span>
+      <a class="hide-sm" href="https://wa.me/919081294043?text=Hello%20Star%20Natural%20Soap!%20I%20would%20like%20to%20know%20more%20about%20your%20products." target="_blank" rel="noopener">
+        WhatsApp: <strong>+91 90812 94043</strong>
+      </a>
+    </div>
+  </div>
+
+  <!-- ======================= PRIMARY HEADER / NAVBAR ======================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="nav-container">
+      <a href="#home" class="brand" id="brandHomeBtn" aria-label="Star Natural Soap Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none">
+            <rect width="40" height="40" rx="12" fill="#133827"/>
+            <path d="M20 7.5L23.2 16.8L32.5 20L23.2 23.2L20 32.5L16.8 23.2L7.5 20L16.8 16.8L20 7.5Z" fill="#D4AF63"/>
+            <circle cx="20" cy="20" r="2.2" fill="#133827"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Star Natural Soap</span>
+          <span class="brand-tag">Pure Herbal Care</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#shop" data-nav-cat="all">Shop All</a>
+        <a href="#shop" data-nav-cat="soaps">Soaps</a>
+        <a href="#shop" data-nav-cat="hair-oil">Hair Oil</a>
+        <a href="#shop" data-nav-cat="shampoo">Shampoo</a>
+        <a href="#offers">Offers</a>
+        <a href="#craft">Our Craft</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="searchToggleBtn" type="button" aria-label="Search products" title="Search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        </button>
+
+        <button class="nav-pill" id="accountNavBtn" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 5-6 8-6s6.5 2 8 6"/></svg>
+          <span id="accountNavLabel">Sign In</span>
+        </button>
+
+        <button class="nav-pill nav-pill-admin" id="adminNavBtn" type="button" title="Admin Portal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M12 3l7 3v6c0 5-3.5 8-7 9-3.5-1-7-4-7-9V6l7-3z"/></svg>
+          <span class="hide-md">Admin</span>
+        </button>
+
+        <button class="cart-btn" id="cartToggleBtn" type="button" aria-label="Open shopping bag">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l1.2 12a1 1 0 0 1-1 1.1H5.8a1 1 0 0 1-1-1.1L6 7z"/><path d="M9 7V6a3 3 0 0 1 6 0v1"/></svg>
+          <span class="cart-btn-text hide-sm">Bag</span>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Expandable Search Bar -->
+    <div class="search-drawer" id="searchDrawer" hidden>
+      <div class="search-drawer-inner">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input type="search" id="globalSearchInput" placeholder="Search honey soap, charcoal, aloe vera, hair oil, shampoo..." autocomplete="off" />
+        <button type="button" id="searchCloseBtn" aria-label="Close search">&times;</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ======================= LOGIN / SIGN UP GATEWAY ======================= -->
+  <div class="auth-overlay" id="authOverlay" aria-modal="true" role="dialog" aria-labelledby="authTitle" hidden>
+    <div class="auth-shell">
+      <div class="auth-visual">
+        <img src="/images/hero-banner.jpg" alt="Handcrafted Star Natural Soap collection" />
+        <div class="auth-visual-scrim"></div>
+        <div class="auth-visual-content">
+          <span class="auth-kicker">Small-Batch Herbal Care</span>
+          <h2>Pure Nature.<br/><em>Handcrafted Daily.</em></h2>
+          <p>Sign in with your mobile number to track orders, see your most-ordered rituals, unlock member coupons like <strong>STAR69</strong>, and checkout faster on WhatsApp.</p>
+          <div class="auth-trust-row">
+            <span>★ 4.9 / 5 Rated</span>
+            <span>🌿 100% Herbal</span>
+            <span>🚚 Free above ₹799</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="auth-panel">
+        <button class="auth-close" id="authCloseBtn" type="button" aria-label="Continue browsing as guest">&times;</button>
+
+        <div class="auth-brand-mini">
+          <svg viewBox="0 0 40 40" fill="none" width="32" height="32">
+            <rect width="40" height="40" rx="12" fill="#133827"/>
+            <path d="M20 7.5L23.2 16.8L32.5 20L23.2 23.2L20 32.5L16.8 23.2L7.5 20L16.8 16.8L20 7.5Z" fill="#D4AF63"/>
+          </svg>
+          <div>
+            <strong>Star Natural Soap</strong>
+            <span>Customer Database Login</span>
+          </div>
+        </div>
+
+        <h1 id="authTitle" class="auth-heading">Welcome Back</h1>
+        <p class="auth-sub" id="authSubtitle">Verified directly from our secure customer database using your mobile number ID.</p>
+
+        <div class="auth-tabs" role="tablist">
+          <button class="auth-tab active" data-auth-mode="login" type="button" role="tab" aria-selected="true">Sign In</button>
+          <button class="auth-tab" data-auth-mode="signup" type="button" role="tab" aria-selected="false">Create Account</button>
+        </div>
+
+        <div class="auth-alert" id="authAlert" hidden></div>
+
+        <!-- Login Form -->
+        <form id="loginForm" class="auth-form" novalidate>
+          <div class="field">
+            <label for="loginMobile">Mobile Number (User ID)</label>
+            <div class="phone-input">
+              <span class="phone-prefix">+91</span>
+              <input id="loginMobile" type="tel" inputmode="numeric" maxlength="10" placeholder="Enter 10-digit mobile number" required />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="loginPassword">Password (6+ characters)</label>
+            <div class="pass-input">
+              <input id="loginPassword" type="password" minlength="6" placeholder="Enter your 6-character password" required />
+              <button type="button" class="toggle-pass" data-toggle-for="loginPassword" aria-label="Show password">Show</button>
+            </div>
+          </div>
+
+          <button class="btn btn-primary btn-block" id="loginSubmitBtn" type="submit">
+            <span>Sign In Securely</span>
+          </button>
+        </form>
+
+        <!-- Sign Up Form -->
+        <form id="signupForm" class="auth-form" novalidate hidden>
+          <div class="field">
+            <label for="signupName">Full Name</label>
+            <input id="signupName" type="text" placeholder="e.g., Priya Patel" required />
+          </div>
+
+          <div class="field">
+            <label for="signupMobile">Mobile Number (Your Permanent User ID)</label>
+            <div class="phone-input">
+              <span class="phone-prefix">+91</span>
+              <input id="signupMobile" type="tel" inputmode="numeric" maxlength="10" placeholder="10-digit mobile number" required />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="signupPassword">Create Password <span class="hint-inline">(minimum 6 characters)</span></label>
+            <div class="pass-input">
+              <input id="signupPassword" type="password" minlength="6" placeholder="Choose a 6+ character password" required />
+              <button type="button" class="toggle-pass" data-toggle-for="signupPassword" aria-label="Show password">Show</button>
+            </div>
+            <div class="pass-meter"><span id="passMeterBar"></span></div>
+            <small class="field-hint" id="passMeterHint">Enter at least 6 characters</small>
+          </div>
+
+          <div class="field">
+            <label for="signupCity">City (optional)</label>
+            <input id="signupCity" type="text" placeholder="e.g., Ahmedabad / Mumbai" />
+          </div>
+
+          <button class="btn btn-primary btn-block" id="signupSubmitBtn" type="submit">
+            <span>Create My Account</span>
+          </button>
+        </form>
+
+        <div class="auth-footer-links">
+          <button type="button" class="link-btn" id="skipAuthBtn">Browse store first &rarr;</button>
+          <span class="dot">•</span>
+          <a href="https://wa.me/919081294043?text=Hi!%20I%20need%20help%20signing%20in%20to%20Star%20Natural%20Soap." target="_blank" rel="noopener">Need help?</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================= MAIN STOREFRONT VIEW ======================= -->
+  <main id="storefrontView">
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+      <div class="hero-media">
+        <img src="/images/hero-banner.jpg" alt="Star Natural Soap artisan herbal soaps and botanical hair oil" />
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <span class="hero-eyebrow">
+            <svg viewBox="0 0 16 16" fill="currentColor" width="12" height="12"><path d="M8 0l2 5.5L16 8l-6 2.5L8 16l-2-5.5L0 8l6-2.5z"/></svg>
+            Artisan Ayurvedic Skincare &amp; Hair Care
+          </span>
+          <h1>Pure Herbal Rituals<br/>for <em>Luminous</em> Skin &amp; Hair</h1>
+          <p>Small-batch cold-process soaps, slow-infused herbal hair oils, and sulfate-free botanical shampoos crafted with raw honey, saffron, multani mitti, besan, aloe vera &amp; farm-fresh milk.</p>
+          <div class="hero-cta">
+            <a href="#shop" class="btn btn-primary btn-lg">Shop Collection</a>
+            <a href="#offers" class="btn btn-glass btn-lg">View Coupons</a>
+          </div>
+          <div class="hero-metrics">
+            <div><strong>100%</strong><span>Herbal Actives</span></div>
+            <div><strong>0%</strong><span>Sulfates &amp; Parabens</span></div>
+            <div><strong>₹799+</strong><span>Free Shipping</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST MARQUEE STRIP -->
+    <section class="trust-strip" aria-label="Brand promises">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <span class="trust-icon">🌿</span>
+          <div><strong>100% Natural Herbs</strong><span>Cold-pressed &amp; chemical-free</span></div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon">🧼</span>
+          <div><strong>Handcrafted Soaps</strong><span>Small-batch cured bars</span></div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon">🚚</span>
+          <div><strong>Fast Delivery</strong><span>₹50 flat • Free above ₹799</span></div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon">💬</span>
+          <div><strong>WhatsApp Checkout</strong><span>Direct order confirmation</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OFFERS & COUPONS SECTION -->
+    <section class="section section-offers" id="offers">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Exclusive Savings</span>
+          <h2>Rewards &amp; Coupon Codes</h2>
+          <p>Click any code to apply it directly to your shopping bag or copy for checkout.</p>
+        </div>
+        <div class="coupons-grid" id="couponsStrip">
+          <!-- Dynamically populated from database -->
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCT CATALOG SECTION -->
+    <section class="section section-shop" id="shop">
+      <div class="container">
+        <div class="section-head section-head-row">
+          <div>
+            <span class="eyebrow">Our Apothecary</span>
+            <h2>Handcrafted Collection</h2>
+            <p id="catalogCountText">Showing authentic herbal care essentials</p>
+          </div>
+          <div class="sort-control">
+            <label for="sortSelect">Sort by</label>
+            <select id="sortSelect">
+              <option value="featured">Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="rating">Top Rated</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Category & Concern Filter Chips -->
+        <div class="filter-bar" role="tablist" aria-label="Filter products">
+          <button class="filter-chip active" data-filter="all" type="button">All Products</button>
+          <button class="filter-chip" data-filter="soaps" type="button">Handmade Soaps</button>
+          <button class="filter-chip" data-filter="hair-oil" type="button">Herbal Hair Oil</button>
+          <button class="filter-chip" data-filter="shampoo" type="button">Herbal Shampoo</button>
+          <button class="filter-chip" data-filter="glow" type="button">✨ Glow &amp; Tan</button>
+          <button class="filter-chip" data-filter="dry" type="button">💧 Dry &amp; Sensitive</button>
+          <button class="filter-chip" data-filter="oily" type="button">🍃 Oily &amp; Detox</button>
+          <button class="filter-chip" data-filter="hair" type="button">🌿 Hair Growth</button>
+        </div>
+
+        <!-- Product Grid -->
+        <div class="products-grid" id="productsGrid">
+          <!-- Rendered live from database -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT / OUR CRAFT SECTION -->
+    <section class="section section-craft" id="craft">
+      <div class="container craft-grid">
+        <div class="craft-media">
+          <img src="/images/about-craft.jpg" alt="Artisan soap making studio with herbs, mortar and pestle, honey and oils" loading="lazy" />
+          <div class="craft-floating-card">
+            <strong>4-Week Cured</strong>
+            <span>Every soap bar is cold-cured naturally to retain rich skin-loving glycerin.</span>
+          </div>
+        </div>
+        <div class="craft-copy">
+          <span class="eyebrow">Our Heritage Craft</span>
+          <h2>Beauty Begins in Pure, Unhurried Nature</h2>
+          <p>At <strong>Star Natural Soap</strong>, every bar and botanical bottle starts with whole raw ingredients — Kashmiri saffron, golden forest honey, roasted gram flour, wild turmeric, cooling aloe leaf pulp, activated bamboo charcoal, and slow-infused Ayurvedic hair herbs.</p>
+          <p>We never cut corners with synthetic detergents, parabens, mineral oils, or artificial shine. Just honest, skin-friendly formulations made in small batches so your family gets genuine care every day.</p>
+          <ul class="craft-list">
+            <li><span class="check">✓</span> Cold-process saponification keeps natural moisture intact</li>
+            <li><span class="check">✓</span> Authentic Indian ubtan &amp; herbal hair oil recipes</li>
+            <li><span class="check">✓</span> Safe for daily face, body &amp; scalp rituals</li>
+            <li><span class="check">✓</span> Direct ordering &amp; real human support on WhatsApp</li>
+          </ul>
+          <a href="#shop" class="btn btn-primary">Explore All Products</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CUSTOMER REVIEWS SECTION -->
+    <section class="section section-reviews">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Community Love</span>
+          <h2>Loved by Real Customers</h2>
+          <p>Rated <strong>4.9 / 5</strong> across handmade soaps and herbal hair care rituals.</p>
+        </div>
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p>“The Star Glow Soap completely replaced my harsh face wash. Within two weeks my skin feels softer, clearer, and genuinely luminous.”</p>
+            <div class="review-author"><strong>Sneha K.</strong><span>Verified Buyer • Ahmedabad</span></div>
+          </article>
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p>“Charcoal &amp; Multani Mitti Soap is magic for oily skin in summer. Unclogs pores without making the skin tight or dry. Ordered twice already!”</p>
+            <div class="review-author"><strong>Rohan M.</strong><span>Verified Buyer • Surat</span></div>
+          </article>
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p>“Using the 200ml Herbal Hair Oil with the Herbal Shampoo reduced my hair fall visibly. Plus WhatsApp checkout &amp; STAR69 discount made it effortless.”</p>
+            <div class="review-author"><strong>Aisha S.</strong><span>Verified Buyer • Vadodara</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHATSAPP BANNER CTA -->
+    <section class="section-cta">
+      <div class="container cta-box">
+        <div>
+          <span class="eyebrow eyebrow-light">Need Help Choosing?</span>
+          <h2>Chat With Our Herbal Care Team on WhatsApp</h2>
+          <p>Get personalized soap or hair-oil recommendations, bulk gifting quotes, or instant order updates directly at <strong>+91 90812 94043</strong>.</p>
+        </div>
+        <a class="btn btn-gold btn-lg" href="https://wa.me/919081294043?text=Hello%20Star%20Natural%20Soap!%20Please%20recommend%20the%20best%20products%20for%20my%20skin%20and%20hair." target="_blank" rel="noopener">
+          Chat on WhatsApp
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================= MY ACCOUNT VIEW ("THEIR OWN PAGE") ======================= -->
+  <section class="page-view" id="accountView" hidden>
+    <div class="container">
+      <div class="page-top-bar">
+        <button class="btn btn-ghost" type="button" data-go-store>&larr; Back to Shop</button>
+        <button class="btn btn-outline-danger" type="button" id="logoutBtn">Sign Out</button>
+      </div>
+
+      <div class="account-hero">
+        <div class="account-avatar" id="accountAvatar">SN</div>
+        <div class="account-meta">
+          <span class="eyebrow">My Herbal Sanctuary</span>
+          <h1 id="accountNameHeading">Hello, Customer</h1>
+          <p id="accountMobileSub">Mobile ID: +91 ---------- • Member since —</p>
+        </div>
+        <button class="btn btn-outline-light" type="button" id="openEditProfileBtn">Edit Profile &amp; Address</button>
+      </div>
+
+      <div class="kpi-grid" id="accountKpis">
+        <div class="kpi-card"><span>Total Orders</span><strong id="kpiMyOrders">0</strong></div>
+        <div class="kpi-card"><span>Total Spent</span><strong id="kpiMySpent">₹0</strong></div>
+        <div class="kpi-card"><span>Most Loved Item</span><strong id="kpiMyFav">—</strong></div>
+        <div class="kpi-card"><span>Total Saved</span><strong id="kpiMySaved">₹0</strong></div>
+      </div>
+
+      <!-- Profile Editor Drawer -->
+      <div class="panel-card" id="editProfileCard" hidden>
+        <h3>Update Profile &amp; Saved Delivery Address</h3>
+        <form id="profileForm" class="form-grid-2">
+          <div class="field"><label>Full Name</label><input id="profName" type="text" required /></div>
+          <div class="field"><label>Email (optional)</label><input id="profEmail" type="email" placeholder="you@example.com" /></div>
+          <div class="field full"><label>Delivery Address</label><textarea id="profAddress" rows="2" placeholder="Flat / House No., Street, Landmark"></textarea></div>
+          <div class="field"><label>City</label><input id="profCity" type="text" placeholder="Ahmedabad" /></div>
+          <div class="field"><label>Pincode</label><input id="profPincode" type="text" maxlength="6" inputmode="numeric" placeholder="380001" /></div>
+          <div class="full form-actions">
+            <button type="submit" class="btn btn-primary">Save Details</button>
+            <button type="button" class="btn btn-ghost" id="cancelEditProfileBtn">Cancel</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Most Ordered Section -->
+      <div class="panel-card">
+        <div class="panel-head">
+          <div>
+            <h3>Most Ordered Products</h3>
+            <p>Your personal favorites ranked from your order history.</p>
+          </div>
+        </div>
+        <div class="most-ordered-grid" id="mostOrderedGrid">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+
+      <!-- Previously Ordered / Order History -->
+      <div class="panel-card">
+        <div class="panel-head">
+          <div>
+            <h3>Previously Ordered &amp; Order Tracking</h3>
+            <p>Track status, view bill details, or reorder any past purchase in one click.</p>
+          </div>
+        </div>
+        <div class="orders-list" id="myOrdersList">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+
+      <!-- Wishlist -->
+      <div class="panel-card">
+        <div class="panel-head">
+          <div>
+            <h3>Saved Wishlist</h3>
+            <p>Products you loved for later.</p>
+          </div>
+        </div>
+        <div class="wishlist-grid" id="wishlistGrid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= ADMIN PORTAL VIEW ======================= -->
+  <section class="page-view admin-view" id="adminView" hidden>
+    <div class="container">
+      <div class="page-top-bar">
+        <button class="btn btn-ghost" type="button" data-go-store>&larr; Back to Storefront</button>
+        <div class="admin-top-actions">
+          <span class="badge-admin">🔐 Live Cloud Database Connected</span>
+          <button class="btn btn-outline-primary" type="button" id="adminRefreshBtn">Refresh Data</button>
+        </div>
+      </div>
+
+      <div class="admin-header">
+        <div>
+          <span class="eyebrow">Back-Office Console</span>
+          <h1>Star Natural Soap — Admin Portal</h1>
+          <p>Track registered users, manage orders &amp; live statuses, edit product prices (including 100ml/200ml/500ml), and control coupons.</p>
+        </div>
+        <button class="btn btn-primary" type="button" id="exportOrdersCsvBtn">Export Orders CSV</button>
+      </div>
+
+      <!-- Admin KPIs -->
+      <div class="kpi-grid kpi-grid-5">
+        <div class="kpi-card"><span>Total Revenue</span><strong id="admRevenue">₹0</strong></div>
+        <div class="kpi-card"><span>Total Orders</span><strong id="admOrders">0</strong></div>
+        <div class="kpi-card"><span>Pending Orders</span><strong id="admPending">0</strong></div>
+        <div class="kpi-card"><span>Customers</span><strong id="admCustomers">0</strong></div>
+        <div class="kpi-card"><span>Avg Order Value</span><strong id="admAov">₹0</strong></div>
+      </div>
+
+      <!-- Admin Tabs -->
+      <div class="admin-tabs" role="tablist">
+        <button class="admin-tab active" data-admin-tab="overview" type="button">Overview</button>
+        <button class="admin-tab" data-admin-tab="orders" type="button">Orders</button>
+        <button class="admin-tab" data-admin-tab="customers" type="button">Customers</button>
+        <button class="admin-tab" data-admin-tab="products" type="button">Products &amp; Pricing</button>
+        <button class="admin-tab" data-admin-tab="coupons" type="button">Coupons</button>
+      </div>
+
+      <!-- Tab: Overview -->
+      <div class="admin-pane" id="adminPaneOverview">
+        <div class="admin-split">
+          <div class="panel-card">
+            <h3>Top-Selling Products</h3>
+            <div id="admTopProducts" class="bar-chart-list"></div>
+          </div>
+          <div class="panel-card">
+            <h3>Recent Orders</h3>
+            <div id="admRecentOrders" class="compact-list"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab: Orders -->
+      <div class="admin-pane" id="adminPaneOrders" hidden>
+        <div class="panel-card">
+          <div class="panel-head panel-head-wrap">
+            <h3>All Orders</h3>
+            <div class="table-controls">
+              <input type="search" id="admOrderSearch" placeholder="Search ID, name, mobile..." />
+              <select id="admOrderStatusFilter">
+                <option value="all">All Statuses</option>
+                <option value="Pending">Pending</option>
+                <option value="Confirmed">Confirmed</option>
+                <option value="Packed">Packed</option>
+                <option value="Shipped">Shipped</option>
+                <option value="Delivered">Delivered</option>
+                <option value="Cancelled">Cancelled</option>
+              </select>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Order ID</th>
+                  <th>Customer / Mobile</th>
+                  <th>Items</th>
+                  <th>Total</th>
+                  <th>Coupon</th>
+                  <th>Status</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="admOrdersTbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab: Customers -->
+      <div class="admin-pane" id="adminPaneCustomers" hidden>
+        <div class="panel-card">
+          <div class="panel-head panel-head-wrap">
+            <h3>Registered Users Database</h3>
+            <input type="search" id="admUserSearch" placeholder="Search name, mobile, city..." />
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Name</th>
+                  <th>Mobile ID</th>
+                  <th>City</th>
+                  <th>Orders</th>
+                  <th>Lifetime Spend</th>
+                  <th>Favorite Product</th>
+                  <th>Last Login</th>
+                  <th>Chat</th>
+                </tr>
+              </thead>
+              <tbody id="admUsersTbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab: Products & Pricing -->
+      <div class="admin-pane" id="adminPaneProducts" hidden>
+        <div class="panel-card">
+          <div class="panel-head panel-head-wrap">
+            <div>
+              <h3>Products &amp; Variant Pricing</h3>
+              <p>Update 100ml / 200ml / 500ml prices, stock, or add new herbal items instantly.</p>
+            </div>
+            <button class="btn btn-primary" type="button" id="admAddProductBtn">+ Add New Product</button>
+          </div>
+          <div id="admProductsList" class="adm-products-grid"></div>
+        </div>
+      </div>
+
+      <!-- Tab: Coupons -->
+      <div class="admin-pane" id="adminPaneCoupons" hidden>
+        <div class="panel-card">
+          <div class="panel-head panel-head-wrap">
+            <div>
+              <h3>Coupon Codes Manager</h3>
+              <p>Toggle, edit, or create promotional coupon codes.</p>
+            </div>
+            <button class="btn btn-primary" type="button" id="admAddCouponBtn">+ Add Coupon</button>
+          </div>
+          <div id="admCouponsList" class="adm-coupons-grid"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= FOOTER ======================= -->
+  <footer class="site-footer" id="siteFooter">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand-text">
+          <span class="brand-name">Star Natural Soap</span>
+          <span class="brand-tag">Pure Herbal Care</span>
+        </div>
+        <p>Handcrafted cold-process soaps, slow-infused herbal hair oils, and gentle Ayurvedic cleansers made with pure ingredients for everyday radiance.</p>
+        <a class="footer-wa" href="https://wa.me/919081294043" target="_blank" rel="noopener">WhatsApp: +91 90812 94043</a>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#shop" data-nav-cat="soaps">Handmade Soaps</a></li>
+          <li><a href="#shop" data-nav-cat="hair-oil">Herbal Hair Oil</a></li>
+          <li><a href="#shop" data-nav-cat="shampoo">Herbal Shampoo</a></li>
+          <li><a href="#offers">Offers &amp; Coupons</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Customer Care</h4>
+        <ul>
+          <li><button class="footer-link" type="button" id="footerAccountBtn">My Orders &amp; Favorites</button></li>
+          <li><button class="footer-link" type="button" id="footerLoginBtn">Sign In / Sign Up</button></li>
+          <li><button class="footer-link" type="button" id="footerAdminBtn">Admin Portal</button></li>
+          <li><a href="https://wa.me/919081294043?text=Hello!%20I%20have%20a%20question%20about%20shipping." target="_blank" rel="noopener">Shipping Support</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Delivery &amp; Offers</h4>
+        <ul class="footer-notes">
+          <li>Flat ₹50 delivery across India</li>
+          <li><strong>FREE delivery</strong> above ₹799</li>
+          <li>Use <strong>STAR69</strong> for ₹69 off above ₹499</li>
+          <li>COD &amp; UPI via WhatsApp checkout</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; 2026 Star Natural Soap. Crafted with pure botanicals.</span>
+      <span>Order directly on WhatsApp • +91 90812 94043</span>
+    </div>
+  </footer>
+
+  <!-- ======================= CART SLIDE-OVER DRAWER ======================= -->
+  <div class="drawer-backdrop" id="cartBackdrop" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping Bag" hidden>
+    <div class="drawer-head">
+      <div>
+        <h3>Your Shopping Bag</h3>
+        <span id="cartItemCountLabel">0 items</span>
+      </div>
+      <button type="button" class="drawer-close" id="cartCloseBtn" aria-label="Close bag">&times;</button>
+    </div>
+
+    <!-- Live Free Delivery Progress Bar -->
+    <div class="shipping-meter" id="shippingMeter">
+      <div class="shipping-meter-text" id="shippingMeterText">Add <strong>₹800</strong> more for FREE delivery</div>
+      <div class="shipping-bar"><span id="shippingBarFill"></span></div>
+    </div>
+
+    <div class="drawer-body" id="cartItemsBody">
+      <!-- Empty state or cart items -->
+    </div>
+
+    <div class="drawer-footer" id="cartDrawerFooter">
+      <!-- Coupon Box -->
+      <div class="coupon-section">
+        <div class="coupon-input-row">
+          <input type="text" id="cartCouponInput" placeholder="Coupon code (e.g., STAR69)" />
+          <button type="button" class="btn btn-secondary" id="applyCouponBtn">Apply</button>
+        </div>
+        <div class="coupon-feedback" id="couponFeedback" hidden></div>
+        <div class="quick-coupons" id="quickCouponsRow"></div>
+      </div>
+
+      <!-- Bill Breakdown -->
+      <div class="bill-summary">
+        <div class="bill-row"><span>Subtotal</span><strong id="billSubtotal">₹0</strong></div>
+        <div class="bill-row discount-row" id="billDiscountRow" hidden>
+          <span id="billDiscountLabel">Coupon Discount</span>
+          <strong id="billDiscount">-₹0</strong>
+        </div>
+        <div class="bill-row"><span>Delivery Charge</span><strong id="billDelivery">₹50</strong></div>
+        <div class="bill-row bill-total"><span>Grand Total</span><strong id="billTotal">₹0</strong></div>
+      </div>
+
+      <button type="button" class="btn btn-primary btn-block btn-lg" id="proceedCheckoutBtn">
+        Checkout on WhatsApp
+      </button>
+    </div>
+  </aside>
+
+  <!-- ======================= PRODUCT QUICK-VIEW MODAL ======================= -->
+  <div class="modal-backdrop" id="productModal" hidden>
+    <div class="modal-card modal-product" role="dialog" aria-modal="true">
+      <button type="button" class="modal-close" data-close-modal="productModal" aria-label="Close">&times;</button>
+      <div id="productModalContent"></div>
+    </div>
+  </div>
+
+  <!-- ======================= WHATSAPP CHECKOUT MODAL ======================= -->
+  <div class="modal-backdrop" id="checkoutModal" hidden>
+    <div class="modal-card modal-checkout" role="dialog" aria-modal="true">
+      <button type="button" class="modal-close" data-close-modal="checkoutModal" aria-label="Close">&times;</button>
+
+      <!-- Step 1: Checkout Details -->
+      <div id="checkoutFormStep">
+        <span class="eyebrow">Final Step</span>
+        <h3>Delivery Details &amp; WhatsApp Order</h3>
+        <p class="modal-sub">Your order will be saved to your account &amp; sent directly to <strong>+91 90812 94043</strong>.</p>
+
+        <form id="checkoutForm" class="form-grid-2">
+          <div class="field"><label>Full Name *</label><input id="coName" type="text" required /></div>
+          <div class="field"><label>Contact Mobile *</label><input id="coPhone" type="tel" maxlength="10" inputmode="numeric" required /></div>
+          <div class="field full"><label>Complete Delivery Address *</label><textarea id="coAddress" rows="2" placeholder="House/Flat No., Society, Road, Landmark" required></textarea></div>
+          <div class="field"><label>City *</label><input id="coCity" type="text" required /></div>
+          <div class="field"><label>Pincode *</label><input id="coPincode" type="text" maxlength="6" inputmode="numeric" required /></div>
+          <div class="field full">
+            <label>Payment Preference</label>
+            <div class="pay-options">
+              <label class="pay-pill"><input type="radio" name="payMethod" value="Cash on Delivery (COD)" checked /> Cash on Delivery</label>
+              <label class="pay-pill"><input type="radio" name="payMethod" value="UPI on WhatsApp" /> UPI via WhatsApp</label>
+            </div>
+          </div>
+          <div class="field full"><label>Order Notes (optional)</label><input id="coNotes" type="text" placeholder="Gift wrap, preferred delivery time, etc." /></div>
+          <div class="full checkout-mini-summary" id="checkoutMiniSummary"></div>
+          <div class="full">
+            <button type="submit" class="btn btn-whatsapp btn-block btn-lg" id="confirmOrderBtn">
+              Confirm &amp; Send Order on WhatsApp
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Step 2: Order Confirmed Receipt -->
+      <div id="checkoutSuccessStep" class="order-success" hidden>
+        <div class="success-icon">✓</div>
+        <h3>Order Saved Successfully!</h3>
+        <p>Order ID: <strong id="confirmedOrderId">SNS-000000-XXXX</strong></p>
+        <p class="modal-sub">Tap below if WhatsApp didn’t open automatically so we can confirm and dispatch your order.</p>
+        <div class="success-actions">
+          <a id="confirmedWaLink" class="btn btn-whatsapp btn-lg btn-block" href="#" target="_blank" rel="noopener">Open WhatsApp to Send Order</a>
+          <button type="button" class="btn btn-secondary btn-block" id="viewOrderInAccountBtn">View in My Orders</button>
+          <button type="button" class="btn btn-ghost btn-block" data-close-modal="checkoutModal">Continue Shopping</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================= ADMIN PRODUCT EDITOR MODAL ======================= -->
+  <div class="modal-backdrop" id="admProductModal" hidden>
+    <div class="modal-card modal-lg" role="dialog" aria-modal="true">
+      <button type="button" class="modal-close" data-close-modal="admProductModal" aria-label="Close">&times;</button>
+      <h3 id="admProdModalTitle">Edit Product</h3>
+      <form id="admProductForm" class="form-grid-2">
+        <input type="hidden" id="apId" />
+        <div class="field"><label>Product Name *</label><input id="apName" type="text" required /></div>
+        <div class="field">
+          <label>Category</label>
+          <select id="apCategory">
+            <option value="soaps">Soaps</option>
+            <option value="hair-oil">Herbal Hair Oil</option>
+            <option value="shampoo">Herbal Shampoo</option>
+          </select>
+        </div>
+        <div class="field"><label>Badge (e.g. Bestseller)</label><input id="apBadge" type="text" /></div>
+        <div class="field"><label>Stock Qty</label><input id="apStock" type="number" min="0" value="50" /></div>
+        <div class="field full"><label>Image URL</label><input id="apImage" type="text" placeholder="/images/star-glow-soap.jpg" /></div>
+        <div class="field full"><label>Short Description</label><textarea id="apShortDesc" rows="2"></textarea></div>
+        <div class="field full"><label>Ingredients (comma separated)</label><input id="apIngredients" type="text" /></div>
+        <div class="field full">
+          <label>Size Variants &amp; Prices (one per line: <code>Label | Price | MRP</code>)</label>
+          <textarea id="apVariants" rows="3" placeholder="100 ml | 110 | 140&#10;200 ml | 180 | 240&#10;500 ml | 499 | 620" required></textarea>
+        </div>
+        <div class="field"><label>Skin / Hair Type</label><input id="apSkinType" type="text" /></div>
+        <div class="field checkbox-row">
+          <label><input id="apFeatured" type="checkbox" /> Featured</label>
+          <label><input id="apActive" type="checkbox" checked /> Visible on Store</label>
+        </div>
+        <div class="full form-actions">
+          <button type="submit" class="btn btn-primary">Save Product to DB</button>
+          <button type="button" class="btn btn-ghost" data-close-modal="admProductModal">Cancel</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ======================= ADMIN COUPON EDITOR MODAL ======================= -->
+  <div class="modal-backdrop" id="admCouponModal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true">
+      <button type="button" class="modal-close" data-close-modal="admCouponModal" aria-label="Close">&times;</button>
+      <h3 id="admCouponModalTitle">Add / Edit Coupon</h3>
+      <form id="admCouponForm" class="form-grid-2">
+        <div class="field"><label>Coupon Code *</label><input id="acCode" type="text" placeholder="STAR69" required /></div>
+        <div class="field"><label>Short Title *</label><input id="acTitle" type="text" placeholder="Flat ₹69 Off" required /></div>
+        <div class="field full"><label>Description</label><input id="acDesc" type="text" placeholder="Save ₹69 on orders above ₹499" /></div>
+        <div class="field">
+          <label>Discount Type</label>
+          <select id="acType">
+            <option value="flat">Flat ₹ Off</option>
+            <option value="percent">Percent % Off</option>
+            <option value="freeship">Free Shipping</option>
+          </select>
+        </div>
+        <div class="field"><label>Value (₹ or %)</label><input id="acValue" type="number" min="0" value="69" /></div>
+        <div class="field"><label>Min Order Above (₹)</label><input id="acMinOrder" type="number" min="0" value="499" /></div>
+        <div class="field"><label>Max Discount Cap (₹)</label><input id="acMaxDiscount" type="number" min="0" value="69" /></div>
+        <div class="field full checkbox-row">
+          <label><input id="acFirstOnly" type="checkbox" /> First Order Only</label>
+          <label><input id="acFeatured" type="checkbox" /> Featured</label>
+          <label><input id="acActive" type="checkbox" checked /> Active</label>
+        </div>
+        <div class="full form-actions">
+          <button type="submit" class="btn btn-primary">Save Coupon</button>
+          <button type="button" class="btn btn-ghost" data-close-modal="admCouponModal">Cancel</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ======================= FLOATING WHATSAPP & TOASTS ======================= -->
+  <a class="fab-whatsapp" href="https://wa.me/919081294043?text=Hello%20Star%20Natural%20Soap!%20I%20have%20a%20question." target="_blank" rel="noopener" aria-label="Chat on WhatsApp" title="WhatsApp: +91 90812 94043">
+    <svg viewBox="0 0 32 32" fill="currentColor" width="26" height="26"><path d="M16 3C8.82 3 3 8.82 3 16c0 2.48.7 4.88 2.02 6.96L3.2 29l6.24-1.76A12.92 12.92 0 0 0 16 29c7.18 0 13-5.82 13-13S23.18 3 16 3zm6.6 18.2c-.28.78-1.64 1.5-2.26 1.58-.58.08-1.32.12-2.12-.14-.48-.16-1.12-.36-1.92-.7-3.38-1.46-5.58-4.9-5.76-5.14-.16-.22-1.38-1.84-1.38-3.5 0-1.66.86-2.48 1.18-2.82.3-.32.66-.4.88-.4h.64c.2 0 .48-.08.74.56.28.66.94 2.3 1.02 2.46.08.16.14.36.02.58-.12.22-.18.36-.36.56-.18.2-.38.44-.54.6-.18.18-.36.38-.16.74.22.36.96 1.58 2.06 2.56 1.42 1.26 2.62 1.66 2.98 1.84.36.18.58.14.8-.1.22-.24.92-1.08 1.16-1.44.24-.36.5-.3.84-.18.34.12 2.18 1.02 2.56 1.2.38.18.62.28.72.44.1.16.1.9-.18 1.68z"/></svg>
+  </a>
+
+  <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+
+  <script src="/app.js" type="module"></script>
+</body>
+</html>

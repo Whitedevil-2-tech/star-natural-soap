@@ -1,0 +1,10 @@
+{
+  "name": "star-natural-soap",
+  "version": "1.0.0",
+  "description": "Star Natural Soap — Pure Ayurvedic & Handmade Herbal Skincare E-Commerce Storefront",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@netlify/blobs": "^8.1.2"
+  }
+}
